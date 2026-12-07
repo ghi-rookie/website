@@ -56,6 +56,13 @@ assets/
 - OGP・Twitterカード・JSON-LD（ProfessionalService）設定済み
 - 正規URL: `https://g-h-i.jp/`（変更時はOGP・canonical・JSON-LDも一括更新）
 
+## アクセス解析（2026-12-07）
+
+- Google アナリティクス 4 を全HTMLページに導入。`<head>` 直後に Google タグ（`GTM-5VW762W8`）。アカウント「G.H.I.」／プロパティ「g-h-i.jp」（muroyama@g-h-i.jp、日本時間・円、Googleへのデータ共有はすべてオフ）
+- **ページを新設したら同じタグを `<head>` 直後に入れる**
+- プライバシーポリシー2本（`privacy/index.html`、`ax/privacy.html`）の「9. アクセス解析ツールの利用」で利用を明示。計測ツールを変えたら両方を同期
+- Netlify の Web Analytics は未使用（Freeプランは保持1日のため）
+
 ## 技術メモ
 
 - レスポンシブ: 1100px（糸・縦書きラベル切替）/ 1024px / 860px（モバイルナビ）
